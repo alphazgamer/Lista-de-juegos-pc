@@ -1,0 +1,232 @@
+/* Estilos generales - MODO OSCURO */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1b1b1b;
+    color: #ffffff;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #2c3e50;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #ffd966;
+}
+
+header p {
+    color: #cccccc;
+}
+
+/* Navegación */
+nav {
+    background: #1a1a2e;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 15px 0;
+    border: 1px solid #2c3e50;
+}
+
+nav a {
+    color: #ffd966;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Contenedor de juegos (grid) */
+#contenedor-juegos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* Tarjeta de cada juego */
+.juego-card {
+    background: #1e1e2e;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    padding: 15px;
+    transition: transform 0.2s;
+    border: 1px solid #2c3e50;
+}
+
+.juego-card:hover {
+    transform: translateY(-5px);
+    background: #2a2a3a;
+}
+
+.juego-card h3 {
+    margin-top: 0;
+    color: #ffd966;
+    border-left: 5px solid #ffd966;
+    padding-left: 10px;
+}
+
+.juego-card img {
+    width: 100%;
+    border-radius: 10px;
+    background: #0a0a0a;
+}
+
+.juego-card p {
+    margin: 10px 0;
+    color: #dddddd;
+}
+
+/* Botón eliminar */
+.btn-eliminar {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+    font-weight: bold;
+}
+
+.btn-eliminar:hover {
+    background-color: #a71d2a;
+}
+
+/* Formulario */
+form {
+    background: #1a1a2e;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #2c3e50;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #ffd966;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #2c3e50;
+    border-radius: 8px;
+    font-family: inherit;
+    box-sizing: border-box;
+    background-color: #0a0a0a;
+    color: #ffffff;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #888888;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #ffd966;
+}
+
+button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e7e34;
+}
+
+button[type="reset"] {
+    background-color: #6c757d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button[type="reset"]:hover {
+    background-color: #5a6268;
+}
+
+/* Sección de información */
+#info {
+    background: #1a1a2e;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #2c3e50;
+}
+
+#info ul li {
+    color: #dddddd;
+    margin: 10px 0;
+}
+
+#info strong {
+    color: #ffd966;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background: #1a1a2e;
+    color: #cccccc;
+    border-radius: 10px;
+    border: 1px solid #2c3e50;
+}
+
+footer a {
+    color: #ffd966;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* Línea horizontal */
+hr {
+    border-color: #2c3e50;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
